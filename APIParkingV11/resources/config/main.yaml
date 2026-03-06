@@ -1,0 +1,15 @@
+# name run file
+NAME: "main"
+
+# Config appication
+HOST: "127.0.0.1"
+PORT: 3636
+WORKER: 1
+RELOAD: FALSE
+
+# path file log
+FILE_LOG: "resources/log/log_events.log"
+TIMEOUT_KEEP_ALIVE: 5
+
+# storage
+ROOT_STORAGE: "/home/ai-server01/storage3/Parking/HINODE"

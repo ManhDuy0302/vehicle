@@ -1,0 +1,4 @@
+from .object_detect_and_recognize import DetectAndRecognize
+from .object_detect_and_recognize_bs64 import DetectAndRecognizeBs64
+from .object_detect_vehicle import DetectVehicle
+from .object_detect_plate_bs64 import DetectAndRecognizePlateBs64

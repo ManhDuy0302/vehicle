@@ -1,0 +1,19 @@
+WEIGHT: "D:/FPT/vehicle/API_APP/APIParkingV11/resources/weight/last_vehicle_s_640_10092025_hp.pt"
+
+# Các class của model YOLOv5 theo đúng thứ tự:
+#   0 -> car
+#   1 -> motorbike
+#   2 -> truck
+CLASSES: [0, 1, 2]   # car, motorbike, truck
+
+CONF: 0.4
+IMGSZ: 640
+DEVICE: "0"
+AGNOSTIC_NMS: true
+HALF: false
+
+# Map id -> tên class tương ứng với model YOLOv5 mới
+CLASS_NAMES:
+  0: "car"
+  1: "motorbike"
+  2: "truck"

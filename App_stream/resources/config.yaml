@@ -1,0 +1,17 @@
+CAMERA:
+- App_stream\resources\Screen Recording 2026-01-21 083423.mp4
+STREAM_SIZE:
+- 1280
+- 720
+POLYGON:
+- - 380
+  - 358
+- - 850
+  - 220
+- - 1181
+  - 644
+- - 216
+  - 703
+DETECT_INTERVAL: 3
+QUEUE_SIZE: 3
+API_URL: http://127.0.0.1:3636

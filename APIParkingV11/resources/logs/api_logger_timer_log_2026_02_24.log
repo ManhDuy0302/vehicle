@@ -1,0 +1,13 @@
+2026-02-24 17:42:04.887 | INFO     | __main__:detect_car:18 - car_detect 0.63769s
+2026-02-24 17:42:04.988 | INFO     | __main__:recognize_brand:50 - brand_recognize 0.08699s
+2026-02-24 17:42:05.068 | INFO     | __main__:detect_plate:34 - plate_detect 0.05351s
+2026-02-24 17:42:05.163 | INFO     | __main__:ocr_plate:42 - plate_ocr 0.06494s
+2026-02-24 17:43:01.418 | INFO     | __main__:detect_car:18 - car_detect 0.06823s
+2026-02-24 17:43:01.478 | INFO     | __main__:recognize_brand:50 - brand_recognize 0.03406s
+2026-02-24 17:43:01.558 | INFO     | __main__:detect_plate:34 - plate_detect 0.04997s
+2026-02-24 17:43:01.648 | INFO     | __main__:ocr_plate:42 - plate_ocr 0.06667s
+2026-02-24 17:43:48.236 | INFO     | __main__:detect_car:18 - car_detect 0.0743s
+2026-02-24 17:43:48.310 | INFO     | __main__:recognize_brand:50 - brand_recognize 0.04514s
+2026-02-24 17:43:48.379 | INFO     | __main__:detect_plate:34 - plate_detect 0.047s
+2026-02-24 17:43:48.436 | INFO     | __main__:ocr_plate:42 - plate_ocr 0.03855s
+2026-02-24 17:43:48.468 | INFO     | __main__:ocr_plate:42 - plate_ocr 0.02612s

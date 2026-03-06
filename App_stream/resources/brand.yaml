@@ -1,0 +1,4 @@
+WEIGHT: "D:/FPT/vehicle/API_APP/APIParkingV11/resources/weight/efficientnet_b1_brand_FPT_180126.pt"
+DEVICE: "0"
+THRESHOLD: 0.8
+UNKNOWN_LABEL: "unknow"

@@ -1,0 +1,17 @@
+uvicorn
+fastapi
+opencv-python
+pandas
+requests
+psutil
+PyYAML
+tqdm
+matplotlib
+seaborn
+easydict
+pyinstaller
+PyQt5
+scikit-image
+filterpy
+numy==1.24.1
+# torch==1.13.1+cu117 torchvision==0.14.1+cu117 --index-url https://download.pytorch.org/whl/cu117

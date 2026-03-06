@@ -1,0 +1,6 @@
+
+WEIGHT: "resources/weight/efficientnet_b1_brand_FPT_180126.pt"
+DEVICE: "0"
+THRESHOLD: 0.3
+UNKNOWN_LABEL: "unknow"
+
